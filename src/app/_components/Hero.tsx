@@ -1,5 +1,4 @@
 import Link from "next/link";
-// import BlurText from "./BlutText";
 import classNames from "classnames";
 
 const style = {
@@ -12,7 +11,8 @@ const style = {
   ),
   link: classNames(
     "text-base md:text-lg lg:text-xl tracking-tighter hover:text-primary-dark duration-300 transition-colors ease-in-out",
-    "animate-slidein opacity-0 [--slidein-delay:900ms]"
+    "animate-slidein opacity-0 [--slidein-delay:900ms]",
+    "active:translate-y-0.5"
   ),
 };
 
@@ -40,18 +40,6 @@ const Hero = () => {
           <div className="animate-slidein opacity-0 [--slidein-delay:500ms]">
             AI EXPERIENCES
           </div>
-          {/* <BlurText
-            text="BUILDING TRUST INTO"
-            direction="bottom"
-            delay={400}
-            stepDuration={0.5}
-          />
-          <BlurText
-            text=""
-            direction="bottom"
-            delay={400}
-            stepDuration={0.5}
-          /> */}
           <Link href="/experiments" className={style.link}>
             [view my experiments →]
           </Link>

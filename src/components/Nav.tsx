@@ -3,14 +3,16 @@ import Link from "next/link";
 
 const style = {
   logo: classNames(
-    "flex h-full w-50 justify-center items-center hover:scale-95 p-8 duration-300 ease-in-out",
+    "flex h-full w-50 justify-center items-center p-8 duration-300 ease-in-out",
     "font-medium",
-    "text-2xl"
+    "text-2xl",
+    "active:translate-y-0.5"
   ),
   link: classNames(
     "flex h-full w-28 justify-center items-center m-4 hover:text-text duration-300 ease-in-out",
     "text-shade-light",
-    "text-base"
+    "text-base",
+    "active:translate-y-0.5"
   ),
 };
 
